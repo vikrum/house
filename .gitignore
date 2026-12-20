@@ -1,0 +1,4 @@
+.build/
+House.app/
+.DS_Store
+.swiftpm/
